@@ -1,4 +1,4 @@
-const BASE_IMAGE_URL = '/api/images'
+const BASE_IMAGE_URL = 'https://task-ruddy-eta-87.vercel.app/api/images'
 
 export const INITIAL_PRODUCTS = [
   {

@@ -3,7 +3,7 @@ import { fetchProducts } from './api/productsApi'
 import ProductCard from './components/ProductCard'
 import ProductFormModal from './components/ProductFormModal'
 
-const STORAGE_KEY = 'product_catalog_items_v3'
+const STORAGE_KEY = 'product_catalog_items_v4'
 
 function readStoredProducts() {
   try {

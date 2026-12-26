@@ -216,6 +216,14 @@ export default function App() {
       <header className="page-header">
         <div className="header-copy">
           <div className="title-row">
+            <img
+              className="brand-icon"
+              src="/app-icon.jpg"
+              alt=""
+              width="48"
+              height="48"
+              aria-hidden="true"
+            />
             <h1>Products</h1>
             {status === 'success' && (
               <span className="count-tag">{products.length}</span>

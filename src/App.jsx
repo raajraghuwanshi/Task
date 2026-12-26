@@ -3,7 +3,7 @@ import { fetchProducts } from './api/productsApi'
 import ProductCard from './components/ProductCard'
 import ProductFormModal from './components/ProductFormModal'
 
-const STORAGE_KEY = 'product_catalog_items_v2'
+const STORAGE_KEY = 'product_catalog_items_v3'
 
 function readStoredProducts() {
   try {
@@ -222,7 +222,7 @@ export default function App() {
             )}
           </div>
           <p className="page-subtitle">
-            Fetched from the local demo API (30 items) and stored in your browser
+            Fetched from the demo API (30 items) and saved locally in your browser
           </p>
         </div>
 

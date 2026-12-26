@@ -1,4 +1,4 @@
-const BASE_IMAGE_URL = 'http://localhost:3001/api/images'
+const BASE_IMAGE_URL = '/api/images'
 
 export const INITIAL_PRODUCTS = [
   {

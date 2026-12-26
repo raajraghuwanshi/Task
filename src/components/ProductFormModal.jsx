@@ -49,14 +49,14 @@ function validate(values) {
   }
 
   const trimmedImage = values.image.trim()
-  if (trimmedImage) {
+  if (trimmedImage && !trimmedImage.startsWith('/')) {
     try {
       const url = new URL(trimmedImage)
       if (url.protocol !== 'http:' && url.protocol !== 'https:') {
-        errors.image = 'Use an http:// or https:// image URL.'
+        errors.image = 'Use an http://, https://, or / relative image path.'
       }
     } catch {
-      errors.image = 'Enter a valid image URL.'
+      errors.image = 'Enter a valid image URL or / path.'
     }
   }
 
